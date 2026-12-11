@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="ERP Frescura Total" width="100%"/>
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="ERP Frescura Total" width="100%"/>
+</a>
 
 <br/>
 
